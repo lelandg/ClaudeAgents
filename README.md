@@ -10,7 +10,7 @@ These are custom agents for Claude Code. To use them, you need to install them i
 
 1. **Clone or download this repository**:
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/lelandg/ClaudeAgents.git
    ```
 
 2. **Copy agent files to your Claude Code agents directory**:
