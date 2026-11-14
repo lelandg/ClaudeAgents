@@ -2,12 +2,12 @@
 
 ## Work Procedures
 - When I ask you to update the code map (or CodeMap), check the last date it was modified, then use git history to look for changes and update appropriate sections.
-- When I ask you to review any code, always use the code reviewer agent.
+- When I ask you to review any code, use the built-in `/code-review` skill (the code-reviewer agent retired 2026-11-14).
 - When I ask to update the code map, use the code map agent
 - Use agent when one is available for a task.
 
-### Code Review Agent Guidelines
-**IMPORTANT**: When using the code-reviewer agent:
+### Code Review Guidelines
+**IMPORTANT**: When reviewing code (`/code-review`):
 1. **Verify assumptions with actual code**: Don't assume issues exist - check the actual implementation
 2. **Read files before claiming problems**: Always inspect the actual code rather than guessing based on patterns
 3. **Check for existing implementations**: Many "potential" issues may already be properly handled
@@ -110,7 +110,7 @@ This ensures that even if power is lost or session ends abruptly, the plan file 
 
 ## Important Agent Usage Notes
 
-**Agent File Creation**: When agents (documentation-specialist, code-reviewer, etc.) report creating files, always verify the file exists afterward. If it doesn't exist, create it directly using the Write tool with the agent's output. Agents sometimes indicate file creation in their summaries without the actual file being written due to their sandboxed execution environment.
+**Agent File Creation**: When agents (e.g. the cl-* department agents) report creating files, always verify the file exists afterward. If it doesn't exist, create it directly using the Write tool with the agent's output. Agents sometimes indicate file creation in their summaries without the actual file being written due to their sandboxed execution environment.
 
 **Agent Folder Documentation**: The file `Claude-Code-Agents-Documentation.md` in the `~/.claude/agents/` folder is documentation about agents, not an agent itself. When searching for or listing agents, ignore this file as it's reference documentation only.
 
@@ -188,7 +188,7 @@ git -C /mnt/d/Documents/Code/GitHub/MyProject log --oneline -5
 
 ## Important Agent Usage Notes
 
-**Agent File Creation**: When agents (documentation-specialist, code-reviewer, etc.) report creating files, always verify the file exists afterward. If it doesn't exist, create it directly using the Write tool with the agent's output. Agents sometimes indicate file creation in their summaries without the actual file being written due to their sandboxed execution environment.
+**Agent File Creation**: When agents (e.g. the cl-* department agents) report creating files, always verify the file exists afterward. If it doesn't exist, create it directly using the Write tool with the agent's output. Agents sometimes indicate file creation in their summaries without the actual file being written due to their sandboxed execution environment.
 
 ## Documentation Procedures
 - Any time you write to a CodeMap.md file, see ~/.claude/CLAUDE_CodeMap.md for specs.

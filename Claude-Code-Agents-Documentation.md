@@ -1,5 +1,9 @@
 # Claude Code Agents Documentation
 
+> **Historical (updated 2026-11-14).** This describes an earlier agent roster.
+> None of the general agents below still ship: `code-reviewer` retired
+> 2026-11-14 (use the built-in `/code-review` skill), the rest earlier.
+
 ## Overview
 
 This document provides comprehensive documentation of all configured agents for Claude Code, detailing their capabilities, use cases, and implementation specifications. This documentation is designed to enable other LLM systems to understand and potentially recreate similar agents in their own formats.
@@ -111,7 +115,7 @@ Maintains comprehensive CodeMap.md documentation files that serve as the definit
 
 ---
 
-## Agent 2: Code Reviewer
+## Agent 2: Code Reviewer (retired 2026-11-14; use `/code-review`)
 
 ### Configuration
 ```yaml
@@ -787,7 +791,7 @@ Writes new code, fixes bugs, implements features, refactors existing code, and s
 Certain scenarios trigger automatic agent collaboration:
 
 1. **Code Writing → Code Review**
-   - After significant code creation, code-reviewer automatically reviews
+   - After significant code creation, run `/code-review` (the code-reviewer agent retired 2026-11-14)
 
 2. **Code Changes → Documentation Update**
    - Major feature additions trigger documentation-specialist
@@ -804,7 +808,7 @@ Certain scenarios trigger automatic agent collaboration:
 ### Manual Agent Invocation
 Users can explicitly request agents:
 ```
-"Use the code-reviewer agent to review this implementation"
+"/code-review this implementation"
 "Have the security-auditor check for vulnerabilities"
 "Get the research-assistant to evaluate database options"
 ```
